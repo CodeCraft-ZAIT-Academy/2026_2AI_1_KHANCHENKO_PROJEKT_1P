@@ -143,12 +143,6 @@
             background: rgba(36, 36, 36, 0.863);
         }
 
-        .product {
-            grid-template-columns: 1fr;
-            gap: 30px;
-            margin: 25px auto;
-        }
-
         .strelochka {
             height: 55px;
             width: 55px;
@@ -187,6 +181,51 @@
             padding: 15px;
             text-align: center;
         }
+
+        .tablica {
+            width: 570px;
+            height: 20px;
+            border-collapse: collapse;
+            font-size: 14px;
+            position: relative;
+            top: -50px;
+        }
+
+        .tablica th,
+        .tablica td {
+            padding: 6px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .tablica th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+
+        .tablica tr:nth-child(even) {
+            background-color: #f5f4f1;
+        }
+
+        .tablica tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        .tablica td {
+            width: 50%;
+            line-height: 1.2;
+        }
+
+        .tablica a {
+            color: #222;
+            text-decoration: underline;
+        }
+
+        .zacherknutij {
+            text-decoration: line-through;
+            text-decoration-color: rgb(219, 18, 18);
+            text-decoration-thickness: 2px;
+        }
     </style>
 </head>
 
@@ -223,6 +262,7 @@
             <h1>Nike Air Force 1'07</h1>
 
             <p class="cena">96 €</p>
+            <p class="zacherknutij" style="color: red; font-size: 18px;"><b>110 €</b></p>
             <p class="skidka">-20%</p>
             <p class="cvet">
                 farba: biela
@@ -256,6 +296,51 @@
             <p style="font-size: 20px;">Materiál a údržba
                 Zvršok: koža / Medzipodrážka: pena / Podrážka: guma
             </p>
+
+        </div>
+
+        <div class="tablica">
+            <h3>Špecifikácie</h3>
+
+            <table class="tablichka">
+                <th class="tablo">
+                    <tr>
+                        <th>Vlastnosť</th>
+                        <th>Hodnota</th>
+                    </tr>
+                </th>
+
+                <tb class="tablo">
+                    <tr>
+                        <td>Kategória</td>
+                        <td>Tenisky</td>
+                    </tr>
+                    <tr>
+                        <td>Základná farba</td>
+                        <td>Biela</td>
+                    </tr>
+                    <tr>
+                        <td>Značka</td>
+                        <td>Nike</td>
+                    </tr>
+                    <tr>
+                        <td>Vek</td>
+                        <td>Dospelí</td>
+                    </tr>
+                    <tr>
+                        <td>Výška obuvi</td>
+                        <td>Nízka obuv</td>
+                    </tr>
+                    <tr>
+                        <td>Hlavná kategória</td>
+                        <td>Obuv</td>
+                    </tr>
+                    <tr>
+                        <td>Údržba</td>
+                        <td>Čistite mäkkou a suchou kefou</td>
+                    </tr>
+                </tb>
+            </table>
 
         </div>
 
